@@ -1,0 +1,31 @@
+body {
+    font-family: italic;
+    background: #d8b1eb;
+}
+
+.container {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background: rgba(151, 65, 147, 0.836);
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #e085ec;
+    color: white;
+    border: none;
+}
+
+.error {
+    color: rgb(255, 30, 0);
+}
